@@ -1,0 +1,451 @@
+/* ==================== Login Page Styles ==================== */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  min-height: 100vh;
+}
+
+/* ==================== Layout ==================== */
+
+.login-page {
+  min-height: 100vh;
+  width: 100%;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 24px 16px;
+
+  background: #ffffff;
+
+  position: relative;
+  overflow: hidden;
+}
+
+.login-page::before {
+  content: '';
+
+  position: absolute;
+
+  width: 300px;
+  height: 320px;
+
+  border-radius: 50%;
+
+  background: #ABC5FF;
+
+  top: 90px;
+  left: -170px;
+
+  opacity: 0.8;
+  z-index: 0;
+}
+
+.login-page::after {
+  content: '';
+
+  position: absolute;
+
+  width: 300px;
+  height: 350px;
+
+  border-radius: 50%;
+
+  background: #ABC5FF;
+
+  bottom: -120px;
+  right: -170px;
+
+  opacity: 0.8;
+  z-index: 0;
+}
+
+.login-card {
+  background: white;
+
+  border-radius: 12px;
+
+  padding: 40px 60px;
+
+  max-width: 600px;
+  width: 100%;
+
+  box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+
+  position: relative;
+  z-index: 1;
+}
+
+/* ==================== Logo ==================== */
+
+.login-logo {
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+.login-logo img {
+  max-width: 200px;
+  height: auto;
+}
+
+/* ==================== Titles ==================== */
+
+.login-title {
+  font-size: 30px;
+  font-weight: 700;
+
+  color: #1a1a1a;
+
+  text-align: center;
+
+  margin-bottom: 8px;
+}
+
+.login-subtitle {
+  font-size: 17px;
+  color: #6b7280;
+
+  text-align: center;
+
+  margin-bottom: 28px;
+}
+
+/* ==================== Labels ==================== */
+
+form label {
+  display: block;
+
+  font-size: 16px;
+  font-weight: 500;
+
+  color: #1a1a1a;
+
+  margin-bottom: 6px;
+}
+
+/* ==================== Inputs ==================== */
+
+.input-group {
+  position: relative;
+  margin-bottom: 15px;
+}
+
+.input-group-text {
+  position: absolute;
+
+  left: 14px;
+  top: 50%;
+
+  transform: translateY(-50%);
+
+  background: transparent !important;
+  border: none !important;
+
+  z-index: 10;
+
+  padding: 0;
+}
+
+.login-input {
+  width: 100%;
+
+  border-radius: 8px !important;
+
+  padding: 14px 46px 14px 46px !important;
+
+  border: 1px solid #e5e7eb !important;
+
+  background: #f9fafb !important;
+
+  font-size: 15px;
+
+  transition: all 0.2s ease;
+}
+
+.login-input:focus {
+  outline: none !important;
+
+  border-color: #367AFF !important;
+
+  background: #ffffff !important;
+
+  box-shadow:
+    0 0 0 3px rgba(54,122,255,0.12) !important;
+}
+
+.login-input::placeholder {
+  color: #9ca3af;
+}
+
+/* ==================== Password Toggle ==================== */
+
+.password-toggle {
+  position: absolute;
+
+  right: 14px;
+  top: 50%;
+
+  transform: translateY(-50%);
+
+  background: transparent;
+  border: none;
+
+  cursor: pointer;
+
+  padding: 4px;
+
+  z-index: 10;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  overflow: hidden;
+}
+
+/* الأيقونة */
+.password-toggle img {
+  transition:
+    transform 0.45s cubic-bezier(0.4, 0, 0.2, 1),
+    opacity 0.35s ease,
+    filter 0.3s ease;
+
+  transform-origin: center;
+
+  opacity: 0.75;
+}
+
+/* العين مقفولة */
+.password-toggle.closed img {
+  transform:
+    translateY(0px)
+    rotate(0deg)
+    scale(1);
+
+  opacity: 0.7;
+}
+
+/* العين مفتوحة */
+.password-toggle.open img {
+  transform:
+    translateY(-4px)
+    rotateX(180deg)
+    scale(1.12);
+
+  opacity: 1;
+
+  filter:
+    drop-shadow(
+      0 0 6px rgba(54,122,255,0.35)
+    );
+}
+
+/* Hover */
+.password-toggle:hover img {
+  opacity: 1;
+}
+
+/* Click */
+.password-toggle:active img {
+  transform:
+    translateY(2px)
+    scale(0.92);
+}
+
+/* ==================== Options ==================== */
+
+.login-options {
+  margin-bottom: 20px;
+}
+
+.login-options input[type="checkbox"] {
+  width: 17px;
+  height: 17px;
+
+  accent-color: #367AFF;
+
+  cursor: pointer;
+}
+
+.login-options label {
+  margin: 0;
+
+  font-size: 15px;
+  font-weight: 400;
+
+  color: #4A5565;
+}
+
+.login-options a {
+  color: #155DFC;
+
+  text-decoration: none;
+
+  font-size: 15px;
+  font-weight: 500;
+}
+
+/* ==================== Buttons ==================== */
+
+.login-btn {
+  width: 100%;
+
+  background: #367AFF;
+  color: white;
+
+  border: none;
+
+  border-radius: 8px;
+
+  padding: 14px;
+
+  font-size: 18px;
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition: all 0.25s ease;
+
+  margin-bottom: 24px;
+}
+
+.login-btn:hover {
+  background: #2563eb;
+
+  transform: translateY(-1px);
+
+  box-shadow:
+    0 4px 12px rgba(54,122,255,0.3);
+}
+
+/* ==================== Divider ==================== */
+
+.divider {
+  position: relative;
+
+  text-align: center;
+
+  color: #6E6E6E;
+
+  margin: 24px 0;
+}
+
+.divider::before,
+.divider::after {
+  content: '';
+
+  position: absolute;
+
+  top: 50%;
+
+  width: calc(50% - 20px);
+  height: 1px;
+
+  background: #e5e7eb;
+}
+
+.divider::before {
+  left: 0;
+}
+
+.divider::after {
+  right: 0;
+}
+
+/* ==================== Google Button ==================== */
+
+.google-btn {
+  width: 100%;
+  height: 52px;
+
+  background: #ffffff;
+
+  border: 1px solid #e5e7eb;
+
+  border-radius: 8px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+
+  font-size: 16px;
+  font-weight: 500;
+
+  cursor: pointer;
+
+  transition: all 0.3s ease;
+}
+
+/* ==================== Signup ==================== */
+
+.signup-link {
+  text-align: center;
+
+  font-size: 16px;
+
+  margin-top: 16px;
+}
+
+.signup-link a {
+  color: #1449E7;
+
+  text-decoration: none;
+
+  font-weight: 500;
+}
+
+/* ==================== Responsive ==================== */
+
+@media (max-width: 768px) {
+
+  .login-card {
+    padding: 36px 32px;
+  }
+
+  .login-title {
+    font-size: 26px;
+  }
+
+  .login-logo img {
+    max-width: 170px;
+  }
+}
+
+@media (max-width: 480px) {
+
+  .login-page {
+    padding: 16px 12px;
+    padding-top: 32px;
+
+    align-items: flex-start;
+  }
+
+  .login-card {
+    padding: 28px 20px;
+  }
+
+  .login-title {
+    font-size: 22px;
+  }
+
+  .login-logo img {
+    max-width: 150px;
+  }
+
+  .login-input {
+    font-size: 14px;
+  }
+
+  .google-btn {
+    font-size: 14px;
+    height: 48px;
+  }
+}
